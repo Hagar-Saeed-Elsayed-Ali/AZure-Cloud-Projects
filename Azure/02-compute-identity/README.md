@@ -19,6 +19,8 @@ Virtual Machines, Virtual Network, NSG, Entra ID, RBAC, Key Vault, Azure Policy,
 ![Architecture](architecture.png)
 
 ## What I learned
-- NSG rules are processed by priority, so an open SSH rule can override a restricted one.
-- A private key printed or shared must be replaced.
-- A VM size may be unavailable in one region, so another size or region is needed.
+-NSG rules are processed by priority, so an open SSH rule can override a restricted one.
+-Granting access through Entra ID groups is easier to manage.
+-Key Vault keeps secrets out of code and repositories.
+-Azure Policy enforces naming and tagging standards.
+-Budgets and alerts help control cost.
