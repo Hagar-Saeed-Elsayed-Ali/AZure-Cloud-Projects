@@ -1,1 +1,1 @@
-# AZure-Cloud-Projects
+# Cloud-Projects
